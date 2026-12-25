@@ -1,8 +1,9 @@
-﻿# Astrology App — Figma Prototype
+# Astrology App: UI Prototype
 
-This repository contains the Figma prototype for the Astrology App.
+A mobile app design prototype made in Figma.
 
-Figma prototype:
-https://www.figma.com/design/ON3f4v018qlMrBDqGt7mHy/Astrology-App?node-id=0-1&t=nZC4F0O16xADZYm6-1
+**[Open the Figma prototype](https://www.figma.com/design/ON3f4v018qlMrBDqGt7mHy/Astrology-App?node-id=0-1&t=nZC4F0O16xADZYm6-1)**
 
-To add a thumbnail image that links to the prototype, upload an image to this repo (suggested name: igma-thumb.png) and I'll update the README to show it.
+---
+
+Built by [Aditya Nayak](https://github.com/Aditya7594)
